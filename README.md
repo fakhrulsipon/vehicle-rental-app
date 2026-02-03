@@ -4,7 +4,7 @@ Built with **Node.js, TypeScript, Express, PostgreSQL**, and fully secured using
 
 ---
 
-## [Live API](https://vehicle-rental-xi.vercel.app/)
+## [Live API](https://vehicle-rental-app-nu.vercel.app/)
 
 ---
 
@@ -102,7 +102,7 @@ src/
 
 ## 1️⃣ Clone the repository
 ```
-git clone https://github.com/rubel6610/vehicle-rental-app.git
+git clone 
 cd vehicle-rental-system
 ```
 
