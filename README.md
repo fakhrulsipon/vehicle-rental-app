@@ -102,7 +102,7 @@ src/
 
 ## 1️⃣ Clone the repository
 ```
-git clone 
+git clone https://github.com/fakhrulsipon/vehicle-rental-app
 cd vehicle-rental-system
 ```
 
